@@ -8,7 +8,7 @@ body {
   margin: 0;
   color: #352b35;
   background-color: #fff7fb;
-  background-image: url("images/dots.svg");
+  background-image: url("dots.svg");
   font-family: "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
   font-size: 16px;
   line-height: 1.7;
@@ -597,7 +597,7 @@ footer {
 /* 10주차: 자바스크립트에서 body에 dark 클래스를 붙이면 색상이 바뀝니다. */
 body.dark {
   background-color: #201c25;
-  background-image: url("images/dots.svg");
+  background-image: url("dots.svg");
   color: #f5e7f1;
   color-scheme: dark;
 }
