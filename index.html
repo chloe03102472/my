@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>또띠의 미니홈피 · 홈</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+    <div class="homepage">
+      <header>
+        <div class="title-row">
+          <span class="tiny-heart" aria-hidden="true">♡</span>
+          <a class="site-title" href="index.html">또띠의 미니홈피</a>
+          <button class="theme-button" id="darkBtn" type="button" aria-pressed="false">☾ 모드 전환</button>
+        </div>
+        <div class="nav-row">
+          <nav aria-label="주 메뉴">
+            <ul class="menu" id="main-menu">
+              <li><a class="active" href="index.html" aria-current="page">홈</a></li>
+              <li><a href="eat.html">맛집</a></li>
+              <li><button type="button" disabled title="준비 중">취미</button></li>
+              <li><button type="button" disabled title="준비 중">다이어리</button></li>
+              <li><button type="button" disabled title="준비 중">사진첩</button></li>
+              <li><button type="button" disabled title="준비 중">방명록</button></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <div class="page-heading"><h1>안녕, 나는 또띠!</h1><span>WELCOME TO MY LITTLE HOME</span></div>
+        <div class="profile-layout">
+          <aside class="profile-sidebar" aria-label="또띠의 캐릭터와 별명 이야기">
+            <figure class="character-card">
+              <img src="images/character.png" alt="검은 단발머리에 줄무늬 옷을 입은 또띠의 도트 캐릭터" width="1199" height="1312">
+              <figcaption>오늘도 또띠답게 <span>♥</span></figcaption>
+            </figure>
+            <section class="nickname-card">
+              <p class="eyebrow">MY NICKNAME</p>
+              <h2>왜 또띠인가?</h2>
+              <p>어렸을 때 외삼촌이 “너 이름이 뭐야?”라고 물으면 <strong>“항또띠!”</strong>라고 대답했다고 해요.</p>
+              <p>그때부터 외삼촌이 부르던 별명, 또띠. 지금은 친오빠도 그렇게 불러서 저의 애칭으로 굳어졌답니다!</p>
+            </section>
+          </aside>
+
+          <section class="heart-panel" aria-labelledby="profile-title">
+            <img class="heart-shape" src="images/heart.svg" alt="">
+            <div class="heart-content">
+              <p class="eyebrow">A LITTLE ABOUT ME</p>
+              <h2 id="profile-title">또띠 소개</h2>
+              <dl>
+                <div><dt>나이</dt><dd>만 20세</dd></div>
+                <div><dt>MBTI</dt><dd>ENFP</dd></div>
+                <div><dt>혈액형</dt><dd>A형</dd></div>
+                <div><dt>거주지</dt><dd>야호</dd></div>
+                <div><dt>별자리</dt><dd>물고기자리</dd></div>
+                <div><dt>생일</dt><dd>3월 10일</dd></div>
+              </dl>
+              <span class="heart-sign" aria-hidden="true">♡</span>
+            </div>
+          </section>
+        </div>
+
+        <section class="music-section" aria-labelledby="music-title">
+          <div class="section-heading"><div><p class="eyebrow">ON REPEAT</p><h2 id="music-title">요새 내가 빠진 노래 ♪</h2></div><span class="music-label">또띠의 플레이리스트</span></div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/to3sjq-CAvA" title="또띠가 요새 빠진 노래 · 유튜브 동영상" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-note">같이 듣자 ♡ <a href="https://www.youtube.com/watch?v=to3sjq-CAvA" target="_blank" rel="noopener noreferrer">유튜브에서 듣기</a></p>
+        </section>
+      </main>
+
+      <footer><span>© 또띠의 미니홈피</span><span class="github-placeholder">GitHub 저장소 · 주소 준비 중</span></footer>
+    </div>
+    
+  <!-- HTML 요소를 먼저 읽은 뒤 자바스크립트를 실행합니다. -->
+  <script src="script.js"></script>
+</body>
+</html>

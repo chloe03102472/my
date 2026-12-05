@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="또띠가 좋아하는 거제 맛집 네 곳과 추천 메뉴">
+  <title>또띠의 미니홈피 · 맛집</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+ 
+    <div class="homepage">
+      <header>
+        <div class="title-row">
+          <span class="tiny-heart" aria-hidden="true">♡</span>
+          <a class="site-title" href="index.html">또띠의 미니홈피</a>
+          <button class="theme-button" id="darkBtn" type="button" aria-pressed="false">☾ 모드 전환</button>
+        </div>
+        <div class="nav-row">
+          <nav aria-label="주 메뉴">
+            <ul class="menu" id="main-menu">
+              <li><a href="index.html">홈</a></li>
+              <li><a class="active" href="eat.html" aria-current="page">맛집</a></li>
+              <li><button type="button" disabled title="준비 중">취미</button></li>
+              <li><button type="button" disabled title="준비 중">다이어리</button></li>
+              <li><button type="button" disabled title="준비 중">사진첩</button></li>
+              <li><button type="button" disabled title="준비 중">방명록</button></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <div class="page-heading"><h1>또띠의 맛집 지도</h1><span>GOOD FOOD, GOOD MOOD</span></div>
+        <div class="food-intro"><div><p class="eyebrow">MY FAVORITE PLACES</p><h2>거제에서 한 끼, 어때? <span>♡</span></h2><p class="food-description">내가 좋아하는 메뉴들을 모아봤어요.</p></div><span class="place-tag">경상남도 · 거제</span></div>
+        <div class="restaurant-cards">
+          <article class="restaurant-card">
+            <div class="food-photo"><img class="main-photo" id="fishPhoto" src="images/haegeumgang-1.jpg" alt="거제해금강회센터의 대방어와 곁들임 음식" width="1200" height="1600"></div>
+            <div class="photo-thumbnails" id="fish-gallery" role="group" aria-label="거제해금강회센터 사진 선택">
+              <button type="button"><img src="images/haegeumgang-1.jpg" alt="거제해금강회센터의 대방어와 곁들임 음식" loading="lazy"></button>
+              <button type="button"><img src="images/haegeumgang-2.jpg" alt="거제해금강회센터의 전체 상차림" loading="lazy"></button>
+              <span>사진을 눌러보세요</span>
+            </div>
+            <div class="card-body"><p class="eyebrow">FOR SASHIMI LOVERS</p><h3>거제해금강회센터</h3><p class="recommended">추천 메뉴 <strong>대방어</strong></p><a class="map-link" href="https://map.naver.com/p/entry/place/1810719830" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a></div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="food-photo collage"><img class="main-photo" src="images/dk-chef.jpg" alt="DK 파히타와 또띠가 먹은 음식들을 모은 네 컷 사진" width="900" height="1600" loading="lazy"></div>
+            <div class="card-body"><p class="eyebrow">A LITTLE SPECIAL MEAL</p><h3>DK쉐프 레스토랑</h3><p class="recommended">추천 메뉴 <strong>DK 파히타</strong></p><a class="map-link" href="https://map.naver.com/p/entry/place/1607335246" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a></div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="food-photo"><img class="main-photo" id="ricePhoto" src="images/jeongwon-1.jpg" alt="정원밥상의 된장찌개와 밥" width="1600" height="1200" loading="lazy"></div>
+            <div class="photo-thumbnails" id="rice-gallery" role="group" aria-label="정원밥상 사진 선택">
+              <button type="button"><img src="images/jeongwon-1.jpg" alt="정원밥상의 된장찌개와 밥" loading="lazy"></button>
+              <button type="button"><img src="images/jeongwon-2.jpg" alt="정원밥상의 된장찌개를 가까이서 찍은 사진" loading="lazy"></button>
+              <button type="button"><img src="images/jeongwon-3.jpg" alt="정원밥상의 찌개와 흰쌀밥" loading="lazy"></button>
+              <button type="button"><img src="images/jeongwon-4.jpg" alt="정원밥상에서 먹은 밥과 찌개" loading="lazy"></button>
+              <button type="button"><img src="images/jeongwon-5.jpg" alt="정원밥상에서 맛있게 먹고 비운 밥그릇 두 개" loading="lazy"></button>
+            </div>
+            <div class="card-body"><p class="eyebrow">TASTES LIKE HOME</p><h3>정원밥상</h3><p class="recommended">추천 메뉴 <strong>된장찌개</strong></p><p class="review">내 고3 시절 단골집,, 현지인 맛집입니다… 된찌도 맛있고 두루치기도 진짜 맛있는데.. 사진은 못 찾겠어서 된찌 사진만 있어요,,, 진짜 밥 2그릇도 뚝딱할 수 있음. <strong>집밥보다 더 집밥 🍚</strong></p><a class="map-link" href="https://map.naver.com/p/entry/place/1428987622" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a></div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="food-photo"><img class="main-photo" id="maraPhoto" src="images/mara-1.jpg" alt="마라달인의 마라샹궈" width="1200" height="1600" loading="lazy"></div>
+            <div class="photo-thumbnails" id="mara-gallery" role="group" aria-label="마라달인 사진 선택">
+              <button type="button"><img src="images/mara-1.jpg" alt="마라달인의 마라샹궈" loading="lazy"></button>
+              <button type="button"><img src="images/mara-2.jpg" alt="마라달인의 꿔바로우" loading="lazy"></button>
+              <span>사진을 눌러보세요</span>
+            </div>
+            <div class="card-body"><p class="eyebrow">MY SPICY FAVORITE</p><h3>마라달인</h3><p class="recommended">추천 메뉴 <strong>마라샹궈 · 꿔바로우</strong></p><p class="review">마라샹궈 원탑..... 꿔바로우 원탑.. 맛집 ♥</p><a class="map-link" href="https://map.naver.com/p/entry/place/1789680133" target="_blank" rel="noopener noreferrer">네이버 지도 보기</a></div>
+          </article>
+        </div>
+      </main>
+
+      <footer><span>© 또띠의 미니홈피</span><span class="github-placeholder">GitHub 저장소 · 주소 준비 중</span></footer>
+    </div>
+   
+  <!-- HTML 요소를 먼저 읽은 뒤 자바스크립트를 실행합니다. -->
+  <script src="script.js"></script>
+</body>
+</html>
